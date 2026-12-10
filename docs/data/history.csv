@@ -57852,3 +57852,326 @@ horodatage,id_session,nom_session,date_session,jour_semaine,heure,coach,lieu,cap
 2026-12-09 06:32:20,137681344,Sculpt 🤎 Reformer,2027-01-29 16:00:00,Vendredi,16:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
 2026-12-09 06:32:20,137681459,Dynamic Fit 🤎 Reformer,2027-01-29 17:00:00,Vendredi,17:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
 2026-12-09 06:32:20,137681534,Fondation 2 🤎 Reformer,2027-01-29 18:00:00,Vendredi,18:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137680684,Fondation 2 🤎 Reformer,2026-12-10 11:15:00,Jeudi,11:15,Eva Bernard,Reformer,7,5,2,28.6,False
+2026-12-10 10:15:33,137680864,Dynamic Fit 🤎 Reformer,2026-12-10 13:15:00,Jeudi,13:15,Eva Bernard,Reformer,7,4,3,42.9,False
+2026-12-10 10:15:33,137681608,Fondation 2 🤎 Reformer,2026-12-11 08:00:00,Vendredi,08:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137681641,Fondation 1 🤎 Reformer,2026-12-11 09:00:00,Vendredi,09:00,Léa Aveline,Reformer,7,5,2,28.6,False
+2026-12-10 10:15:33,137681693,Core & Tone 🤎 Reformer,2026-12-11 10:00:00,Vendredi,10:00,Léa Aveline,Reformer,7,6,1,14.3,False
+2026-12-10 10:15:33,137681762,Core & Tone 🤎 Reformer,2026-12-11 12:15:00,Vendredi,12:15,Léa Aveline,Reformer,7,5,2,28.6,False
+2026-12-10 10:15:33,137681820,Fondation 2 🤎 Reformer,2026-12-11 13:15:00,Vendredi,13:15,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137681292,Fondation 1 🤎 Reformer,2026-12-11 15:00:00,Vendredi,15:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137681350,Sculpt 🤎 Reformer,2026-12-11 16:00:00,Vendredi,16:00,Nathalie Hamm,Reformer,7,4,3,42.9,False
+2026-12-10 10:15:33,137681454,Dynamic Fit 🤎 Reformer,2026-12-11 17:00:00,Vendredi,17:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137681501,Fondation 2 🤎 Reformer,2026-12-11 18:00:00,Vendredi,18:00,Nathalie Hamm,Reformer,7,6,1,14.3,False
+2026-12-10 10:15:33,137682657,Sculpt 🤎 Reformer,2026-12-12 09:00:00,Samedi,09:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137682678,Core & Tone 🤎 Reformer,2026-12-12 10:00:00,Samedi,10:00,Nathalie Hamm,Reformer,7,4,3,42.9,False
+2026-12-10 10:15:33,137682738,Dynamic Fit 🤎 Reformer,2026-12-12 11:00:00,Samedi,11:00,Nathalie Hamm,Reformer,7,3,4,57.1,False
+2026-12-10 10:15:33,137682813,Fondation 2 🤎 Reformer,2026-12-12 12:00:00,Samedi,12:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137682852,Fondation 1 🤎 Reformer,2026-12-13 09:00:00,Dimanche,09:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137683026,Sculpt 🤎 Reformer,2026-12-13 10:00:00,Dimanche,10:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137683092,Dynamic Fit 🤎 Reformer,2026-12-13 11:00:00,Dimanche,11:00,Nathalie Hamm,Reformer,7,5,2,28.6,False
+2026-12-10 10:15:33,137682966,Core & Tone 🤎 Reformer,2026-12-13 12:00:00,Dimanche,12:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137617889,Fondation 2 🤎 Reformer,2026-12-14 07:00:00,Lundi,07:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137618014,Sculpt 🤎 Reformer,2026-12-14 08:00:00,Lundi,08:00,Nathalie Hamm,Reformer,7,5,2,28.6,False
+2026-12-10 10:15:33,137618288,Dynamic Fit 🤎 Reformer,2026-12-14 09:00:00,Lundi,09:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137618350,Core & Tone 🤎 Reformer,2026-12-14 11:00:00,Lundi,11:00,Nathalie Hamm,Reformer,7,5,2,28.6,False
+2026-12-10 10:15:33,137618739,Fondation 2 🤎 Reformer,2026-12-14 17:00:00,Lundi,17:00,Eva Bernard,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137618832,Core & Tone 🤎 Reformer,2026-12-14 18:00:00,Lundi,18:00,Eva Bernard,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137619184,Sculpt 🤎 Reformer,2026-12-14 19:00:00,Lundi,19:00,Eva Bernard,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137619921,Fondation 2 🤎 Reformer,2026-12-15 07:00:00,Mardi,07:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620007,Core & Tone 🤎 Reformer,2026-12-15 08:00:00,Mardi,08:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620107,Fondation 1 🤎 Reformer,2026-12-15 09:00:00,Mardi,09:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620066,Fondation 2 🤎 Reformer,2026-12-15 10:00:00,Mardi,10:00,Nathalie Hamm,Reformer,7,6,1,14.3,False
+2026-12-10 10:15:33,137620239,Sculpt 🤎 Reformer,2026-12-15 12:15:00,Mardi,12:15,Léa Aveline,Reformer,7,4,3,42.9,False
+2026-12-10 10:15:33,138840122,Dynamic Fit ⭐️ Pilates Mat,2026-12-15 12:15:00,Mardi,12:15,JEAN DUTARTRE,Mat,8,8,0,0.0,False
+2026-12-10 10:15:33,137620385,Dynamic Fit 🤎 Reformer,2026-12-15 13:15:00,Mardi,13:15,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,138840184,Fondation 2 ⭐️ Pilates Mat ,2026-12-15 13:15:00,Mardi,13:15,JEAN DUTARTRE,Mat,8,8,0,0.0,False
+2026-12-10 10:15:33,137620333,Soft & Stretch 🤎 Reformer,2026-12-15 14:30:00,Mardi,14:30,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620439,Core & Tone 🤎 Reformer,2026-12-15 16:00:00,Mardi,16:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620511,Fondation 2 🤎 Reformer,2026-12-15 17:00:00,Mardi,17:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620550,Dynamic Fit 🤎 Reformer,2026-12-15 18:00:00,Mardi,18:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620594,Sculpt 🤎 Reformer,2026-12-15 19:00:00,Mardi,19:00,Léa Aveline,Reformer,7,6,1,14.3,False
+2026-12-10 10:15:33,137679312,Sculpt 🤎 Reformer,2026-12-16 07:00:00,Mercredi,07:00,Nathalie Hamm,Reformer,7,6,1,14.3,False
+2026-12-10 10:15:33,137679397,Core & Tone 🤎 Reformer,2026-12-16 08:00:00,Mercredi,08:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137679449,Fondation 2 🤎 Reformer,2026-12-16 09:00:00,Mercredi,09:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137679515,Soft & Stretch 🤎 Reformer,2026-12-16 11:00:00,Mercredi,11:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137679579,Fondation 2 🤎 Reformer,2026-12-16 12:15:00,Mercredi,12:15,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137679744,Flow Trio 🤎 Reformer,2026-12-16 13:15:00,Mercredi,13:15,Nathalie Hamm,Reformer,7,6,1,14.3,False
+2026-12-10 10:15:33,145819170,Dynamic Fit 🤎 Reformer,2026-12-16 14:30:00,Mercredi,14:30,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137680357,Fondation 1 🤎 Reformer,2026-12-16 17:00:00,Mercredi,17:00,Léa Aveline,Reformer,7,6,1,14.3,False
+2026-12-10 10:15:33,137680420,Fondation 2 🤎 Reformer,2026-12-16 18:00:00,Mercredi,18:00,Léa Aveline,Reformer,7,4,3,42.9,False
+2026-12-10 10:15:33,137680492,Core & Tone 🤎 Reformer,2026-12-16 19:00:00,Mercredi,19:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137680522,Sculpt 🤎 Reformer,2026-12-16 20:00:00,Mercredi,20:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137680598,Dynamic Fit 🤎 Reformer,2026-12-17 09:30:00,Jeudi,09:30,Eva Bernard,Reformer,7,6,1,14.3,False
+2026-12-10 10:15:33,137680741,Core & Tone 🤎 Reformer,2026-12-17 10:25:00,Jeudi,10:25,Eva Bernard,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137680690,Fondation 2 🤎 Reformer,2026-12-17 11:15:00,Jeudi,11:15,Eva Bernard,Reformer,7,5,2,28.6,False
+2026-12-10 10:15:33,137680810,Sculpt 🤎 Reformer,2026-12-17 12:15:00,Jeudi,12:15,Eva Bernard,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137680854,Dynamic Fit 🤎 Reformer,2026-12-17 13:15:00,Jeudi,13:15,Eva Bernard,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137681596,Fondation 2 🤎 Reformer,2026-12-18 08:00:00,Vendredi,08:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137681646,Fondation 1 🤎 Reformer,2026-12-18 09:00:00,Vendredi,09:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137681701,Core & Tone 🤎 Reformer,2026-12-18 10:00:00,Vendredi,10:00,Léa Aveline,Reformer,7,6,1,14.3,False
+2026-12-10 10:15:33,137681763,Core & Tone 🤎 Reformer,2026-12-18 12:15:00,Vendredi,12:15,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137681819,Fondation 2 🤎 Reformer,2026-12-18 13:15:00,Vendredi,13:15,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137681317,Fondation 1 🤎 Reformer,2026-12-18 15:00:00,Vendredi,15:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137681337,Sculpt 🤎 Reformer,2026-12-18 16:00:00,Vendredi,16:00,Nathalie Hamm,Reformer,7,6,1,14.3,False
+2026-12-10 10:15:33,137681463,Dynamic Fit 🤎 Reformer,2026-12-18 17:00:00,Vendredi,17:00,Nathalie Hamm,Reformer,7,6,1,14.3,False
+2026-12-10 10:15:33,137681508,Fondation 2 🤎 Reformer,2026-12-18 18:00:00,Vendredi,18:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137682637,Sculpt 🤎 Reformer,2026-12-19 09:00:00,Samedi,09:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137682684,Core & Tone 🤎 Reformer,2026-12-19 10:00:00,Samedi,10:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137682735,Dynamic Fit 🤎 Reformer,2026-12-19 11:00:00,Samedi,11:00,Léa Aveline,Reformer,7,5,2,28.6,False
+2026-12-10 10:15:33,137682814,Fondation 2 🤎 Reformer,2026-12-19 12:00:00,Samedi,12:00,Léa Aveline,Reformer,7,6,1,14.3,False
+2026-12-10 10:15:33,137682854,Fondation 1 🤎 Reformer,2026-12-20 09:00:00,Dimanche,09:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137683020,Sculpt 🤎 Reformer,2026-12-20 10:00:00,Dimanche,10:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137683073,Dynamic Fit 🤎 Reformer,2026-12-20 11:00:00,Dimanche,11:00,Léa Aveline,Reformer,7,6,1,14.3,False
+2026-12-10 10:15:33,137682962,Core & Tone 🤎 Reformer,2026-12-20 12:00:00,Dimanche,12:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137617890,Fondation 2 🤎 Reformer,2026-12-21 07:00:00,Lundi,07:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137618030,Sculpt 🤎 Reformer,2026-12-21 08:00:00,Lundi,08:00,Nathalie Hamm,Reformer,7,5,2,28.6,False
+2026-12-10 10:15:33,137618287,Dynamic Fit 🤎 Reformer,2026-12-21 09:00:00,Lundi,09:00,Nathalie Hamm,Reformer,7,6,1,14.3,False
+2026-12-10 10:15:33,137618345,Core & Tone 🤎 Reformer,2026-12-21 11:00:00,Lundi,11:00,Nathalie Hamm,Reformer,7,6,1,14.3,False
+2026-12-10 10:15:33,137618397,Fondation 2 🤎 Reformer,2026-12-21 12:15:00,Lundi,12:15,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620277,Dynamic Fit 🤎 Reformer,2026-12-21 13:15:00,Lundi,13:15,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137618740,Fondation 2 🤎 Reformer,2026-12-21 17:00:00,Lundi,17:00,Eva Bernard,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137618830,Core & Tone 🤎 Reformer,2026-12-21 18:00:00,Lundi,18:00,Eva Bernard,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137619280,Sculpt 🤎 Reformer,2026-12-21 19:00:00,Lundi,19:00,Eva Bernard,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137619918,Fondation 2 🤎 Reformer,2026-12-22 07:00:00,Mardi,07:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620001,Core & Tone 🤎 Reformer,2026-12-22 08:00:00,Mardi,08:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620085,Fondation 1 🤎 Reformer,2026-12-22 09:00:00,Mardi,09:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620048,Fondation 2 🤎 Reformer,2026-12-22 10:00:00,Mardi,10:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620225,Sculpt 🤎 Reformer,2026-12-22 12:15:00,Mardi,12:15,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,138840111,Dynamic Fit ⭐️ Pilates Mat,2026-12-22 12:15:00,Mardi,12:15,JEAN DUTARTRE,Mat,8,8,0,0.0,False
+2026-12-10 10:15:33,137620387,Dynamic Fit 🤎 Reformer,2026-12-22 13:15:00,Mardi,13:15,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,138840189,Fondation 2 ⭐️ Pilates Mat ,2026-12-22 13:15:00,Mardi,13:15,JEAN DUTARTRE,Mat,8,8,0,0.0,False
+2026-12-10 10:15:33,137620331,Soft & Stretch 🤎 Reformer,2026-12-22 14:30:00,Mardi,14:30,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620453,Core & Tone 🤎 Reformer,2026-12-22 16:00:00,Mardi,16:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620486,Fondation 2 🤎 Reformer,2026-12-22 17:00:00,Mardi,17:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620571,Dynamic Fit 🤎 Reformer,2026-12-22 18:00:00,Mardi,18:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620599,Sculpt 🤎 Reformer,2026-12-22 19:00:00,Mardi,19:00,Léa Aveline,Reformer,7,6,1,14.3,False
+2026-12-10 10:15:33,137679306,Sculpt 🤎 Reformer,2026-12-23 07:00:00,Mercredi,07:00,Nathalie Hamm,Reformer,7,6,1,14.3,False
+2026-12-10 10:15:33,137679378,Core & Tone 🤎 Reformer,2026-12-23 08:00:00,Mercredi,08:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137679458,Fondation 2 🤎 Reformer,2026-12-23 09:00:00,Mercredi,09:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137679526,Soft & Stretch 🤎 Reformer,2026-12-23 11:00:00,Mercredi,11:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137679601,Fondation 2 🤎 Reformer,2026-12-23 12:15:00,Mercredi,12:15,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137679712,Flow Trio 🤎 Reformer,2026-12-23 13:15:00,Mercredi,13:15,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,146179797,Dynamic Fit 🤎 Reformer,2026-12-23 14:30:00,Mercredi,14:30,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137680365,Fondation 1 🤎 Reformer,2026-12-23 17:00:00,Mercredi,17:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137680412,Fondation 2 🤎 Reformer,2026-12-23 18:00:00,Mercredi,18:00,Léa Aveline,Reformer,7,5,2,28.6,False
+2026-12-10 10:15:33,137680474,Core & Tone 🤎 Reformer,2026-12-23 19:00:00,Mercredi,19:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137680514,Sculpt 🤎 Reformer,2026-12-23 20:00:00,Mercredi,20:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137680577,Dynamic Fit 🤎 Reformer,2026-12-24 09:30:00,Jeudi,09:30,Eva Bernard,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137680745,Core & Tone 🤎 Reformer,2026-12-24 10:25:00,Jeudi,10:25,Eva Bernard,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137680712,Fondation 2 🤎 Reformer,2026-12-24 11:15:00,Jeudi,11:15,Eva Bernard,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137680824,Sculpt 🤎 Reformer,2026-12-24 12:15:00,Jeudi,12:15,Eva Bernard,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137680865,Dynamic Fit 🤎 Reformer,2026-12-24 13:15:00,Jeudi,13:15,Eva Bernard,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137682636,Sculpt 🤎 Reformer,2026-12-26 09:00:00,Samedi,09:00,Léa Aveline,Reformer,7,4,3,42.9,False
+2026-12-10 10:15:33,137682681,Core & Tone 🤎 Reformer,2026-12-26 10:00:00,Samedi,10:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137682739,Dynamic Fit 🤎 Reformer,2026-12-26 11:00:00,Samedi,11:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137682800,Fondation 2 🤎 Reformer,2026-12-26 12:00:00,Samedi,12:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137682870,Fondation 1 🤎 Reformer,2026-12-27 09:00:00,Dimanche,09:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137683024,Sculpt 🤎 Reformer,2026-12-27 10:00:00,Dimanche,10:00,Léa Aveline,Reformer,7,6,1,14.3,False
+2026-12-10 10:15:33,137683078,Dynamic Fit 🤎 Reformer,2026-12-27 11:00:00,Dimanche,11:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137682981,Core & Tone 🤎 Reformer,2026-12-27 12:00:00,Dimanche,12:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137617891,Fondation 2 🤎 Reformer,2026-12-28 07:00:00,Lundi,07:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137618020,Sculpt 🤎 Reformer,2026-12-28 08:00:00,Lundi,08:00,Nathalie Hamm,Reformer,7,6,1,14.3,False
+2026-12-10 10:15:33,137618286,Dynamic Fit 🤎 Reformer,2026-12-28 09:00:00,Lundi,09:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137618351,Core & Tone 🤎 Reformer,2026-12-28 11:00:00,Lundi,11:00,Nathalie Hamm,Reformer,7,6,1,14.3,False
+2026-12-10 10:15:33,137618405,Fondation 2 🤎 Reformer,2026-12-28 12:15:00,Lundi,12:15,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620278,Dynamic Fit 🤎 Reformer,2026-12-28 13:15:00,Lundi,13:15,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137618734,Fondation 2 🤎 Reformer,2026-12-28 17:00:00,Lundi,17:00,Eva Bernard,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137618824,Core & Tone 🤎 Reformer,2026-12-28 18:00:00,Lundi,18:00,Eva Bernard,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137619323,Sculpt 🤎 Reformer,2026-12-28 19:00:00,Lundi,19:00,Eva Bernard,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137619913,Fondation 2 🤎 Reformer,2026-12-29 07:00:00,Mardi,07:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620012,Core & Tone 🤎 Reformer,2026-12-29 08:00:00,Mardi,08:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620113,Fondation 1 🤎 Reformer,2026-12-29 09:00:00,Mardi,09:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620040,Fondation 2 🤎 Reformer,2026-12-29 10:00:00,Mardi,10:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620221,Sculpt 🤎 Reformer,2026-12-29 12:15:00,Mardi,12:15,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,138840112,Dynamic Fit ⭐️ Pilates Mat,2026-12-29 12:15:00,Mardi,12:15,JEAN DUTARTRE,Mat,8,8,0,0.0,False
+2026-12-10 10:15:33,137620379,Dynamic Fit 🤎 Reformer,2026-12-29 13:15:00,Mardi,13:15,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,138840188,Fondation 2 ⭐️ Pilates Mat ,2026-12-29 13:15:00,Mardi,13:15,JEAN DUTARTRE,Mat,8,8,0,0.0,False
+2026-12-10 10:15:33,137620332,Soft & Stretch 🤎 Reformer,2026-12-29 14:30:00,Mardi,14:30,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620446,Core & Tone 🤎 Reformer,2026-12-29 16:00:00,Mardi,16:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620489,Fondation 2 🤎 Reformer,2026-12-29 17:00:00,Mardi,17:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620564,Dynamic Fit 🤎 Reformer,2026-12-29 18:00:00,Mardi,18:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620615,Sculpt 🤎 Reformer,2026-12-29 19:00:00,Mardi,19:00,Léa Aveline,Reformer,7,6,1,14.3,False
+2026-12-10 10:15:33,137679309,Sculpt 🤎 Reformer,2026-12-30 07:00:00,Mercredi,07:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137679386,Core & Tone 🤎 Reformer,2026-12-30 08:00:00,Mercredi,08:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137679454,Fondation 2 🤎 Reformer,2026-12-30 09:00:00,Mercredi,09:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137679527,Soft & Stretch 🤎 Reformer,2026-12-30 11:00:00,Mercredi,11:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137679600,Fondation 2 🤎 Reformer,2026-12-30 12:15:00,Mercredi,12:15,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137679722,Flow Trio 🤎 Reformer,2026-12-30 13:15:00,Mercredi,13:15,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,146588510,Dynamic Fit 🤎 Reformer,2026-12-30 14:30:00,Mercredi,14:30,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137680355,Fondation 1 🤎 Reformer,2026-12-30 17:00:00,Mercredi,17:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137680411,Fondation 2 🤎 Reformer,2026-12-30 18:00:00,Mercredi,18:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137680487,Core & Tone 🤎 Reformer,2026-12-30 19:00:00,Mercredi,19:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137680537,Sculpt 🤎 Reformer,2026-12-30 20:00:00,Mercredi,20:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137680584,Dynamic Fit 🤎 Reformer,2026-12-31 09:30:00,Jeudi,09:30,Eva Bernard,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137680749,Core & Tone 🤎 Reformer,2026-12-31 10:25:00,Jeudi,10:25,Eva Bernard,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137680699,Fondation 2 🤎 Reformer,2026-12-31 11:15:00,Jeudi,11:15,Eva Bernard,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137680813,Sculpt 🤎 Reformer,2026-12-31 12:15:00,Jeudi,12:15,Eva Bernard,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137680851,Dynamic Fit 🤎 Reformer,2026-12-31 13:15:00,Jeudi,13:15,Eva Bernard,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137682620,Sculpt 🤎 Reformer,2027-01-02 09:00:00,Samedi,09:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137682683,Core & Tone 🤎 Reformer,2027-01-02 10:00:00,Samedi,10:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137682742,Dynamic Fit 🤎 Reformer,2027-01-02 11:00:00,Samedi,11:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137682812,Fondation 2 🤎 Reformer,2027-01-02 12:00:00,Samedi,12:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137682860,Fondation 1 🤎 Reformer,2027-01-03 09:00:00,Dimanche,09:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137683032,Sculpt 🤎 Reformer,2027-01-03 10:00:00,Dimanche,10:00,Léa Aveline,Reformer,7,6,1,14.3,False
+2026-12-10 10:15:33,137683099,Dynamic Fit 🤎 Reformer,2027-01-03 11:00:00,Dimanche,11:00,Léa Aveline,Reformer,7,6,1,14.3,False
+2026-12-10 10:15:33,137682965,Core & Tone 🤎 Reformer,2027-01-03 12:00:00,Dimanche,12:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137617920,Fondation 2 🤎 Reformer,2027-01-04 07:00:00,Lundi,07:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137618021,Sculpt 🤎 Reformer,2027-01-04 08:00:00,Lundi,08:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137618282,Dynamic Fit 🤎 Reformer,2027-01-04 09:00:00,Lundi,09:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137618343,Core & Tone 🤎 Reformer,2027-01-04 11:00:00,Lundi,11:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137618401,Fondation 2 🤎 Reformer,2027-01-04 12:15:00,Lundi,12:15,Nathalie Hamm,Reformer,7,6,1,14.3,False
+2026-12-10 10:15:33,137620282,Dynamic Fit 🤎 Reformer,2027-01-04 13:15:00,Lundi,13:15,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137618723,Fondation 2 🤎 Reformer,2027-01-04 17:00:00,Lundi,17:00,Eva Bernard,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137618823,Core & Tone 🤎 Reformer,2027-01-04 18:00:00,Lundi,18:00,Eva Bernard,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137619255,Sculpt 🤎 Reformer,2027-01-04 19:00:00,Lundi,19:00,Eva Bernard,Reformer,7,6,1,14.3,False
+2026-12-10 10:15:33,137619939,Fondation 2 🤎 Reformer,2027-01-05 07:00:00,Mardi,07:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137619988,Core & Tone 🤎 Reformer,2027-01-05 08:00:00,Mardi,08:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620093,Fondation 1 🤎 Reformer,2027-01-05 09:00:00,Mardi,09:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620054,Fondation 2 🤎 Reformer,2027-01-05 10:00:00,Mardi,10:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620228,Sculpt 🤎 Reformer,2027-01-05 12:15:00,Mardi,12:15,Léa Aveline,Reformer,7,6,1,14.3,False
+2026-12-10 10:15:33,137620386,Dynamic Fit 🤎 Reformer,2027-01-05 13:15:00,Mardi,13:15,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620327,Soft & Stretch 🤎 Reformer,2027-01-05 14:30:00,Mardi,14:30,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620442,Core & Tone 🤎 Reformer,2027-01-05 16:00:00,Mardi,16:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620504,Fondation 2 🤎 Reformer,2027-01-05 17:00:00,Mardi,17:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620554,Dynamic Fit 🤎 Reformer,2027-01-05 18:00:00,Mardi,18:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620605,Sculpt 🤎 Reformer,2027-01-05 19:00:00,Mardi,19:00,Léa Aveline,Reformer,7,5,2,28.6,False
+2026-12-10 10:15:33,137679303,Sculpt 🤎 Reformer,2027-01-06 07:00:00,Mercredi,07:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137679404,Core & Tone 🤎 Reformer,2027-01-06 08:00:00,Mercredi,08:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137679460,Fondation 2 🤎 Reformer,2027-01-06 09:00:00,Mercredi,09:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137679519,Soft & Stretch 🤎 Reformer,2027-01-06 11:00:00,Mercredi,11:00,Nathalie Hamm,Reformer,7,6,1,14.3,False
+2026-12-10 10:15:33,137679580,Fondation 2 🤎 Reformer,2027-01-06 12:15:00,Mercredi,12:15,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137679739,Flow Trio 🤎 Reformer,2027-01-06 13:15:00,Mercredi,13:15,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,147048957,Dynamic Fit 🤎 Reformer,2027-01-06 14:30:00,Mercredi,14:30,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137680364,Fondation 1 🤎 Reformer,2027-01-06 17:00:00,Mercredi,17:00,Léa Aveline,Reformer,7,3,4,57.1,False
+2026-12-10 10:15:33,137680422,Fondation 2 🤎 Reformer,2027-01-06 18:00:00,Mercredi,18:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137680486,Core & Tone 🤎 Reformer,2027-01-06 19:00:00,Mercredi,19:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137680532,Sculpt 🤎 Reformer,2027-01-06 20:00:00,Mercredi,20:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137680576,Dynamic Fit 🤎 Reformer,2027-01-07 09:30:00,Jeudi,09:30,Eva Bernard,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137680747,Core & Tone 🤎 Reformer,2027-01-07 10:25:00,Jeudi,10:25,Eva Bernard,Reformer,7,6,1,14.3,False
+2026-12-10 10:15:33,137680688,Fondation 2 🤎 Reformer,2027-01-07 11:15:00,Jeudi,11:15,Eva Bernard,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137680804,Sculpt 🤎 Reformer,2027-01-07 12:15:00,Jeudi,12:15,Eva Bernard,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137680862,Dynamic Fit 🤎 Reformer,2027-01-07 13:15:00,Jeudi,13:15,Eva Bernard,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137681595,Fondation 2 🤎 Reformer,2027-01-08 08:00:00,Vendredi,08:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137681649,Fondation 1 🤎 Reformer,2027-01-08 09:00:00,Vendredi,09:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137681726,Core & Tone 🤎 Reformer,2027-01-08 10:00:00,Vendredi,10:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137681766,Core & Tone 🤎 Reformer,2027-01-08 12:15:00,Vendredi,12:15,Léa Aveline,Reformer,7,6,1,14.3,False
+2026-12-10 10:15:33,137681818,Fondation 2 🤎 Reformer,2027-01-08 13:15:00,Vendredi,13:15,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137681298,Fondation 1 🤎 Reformer,2027-01-08 15:00:00,Vendredi,15:00,Nathalie Hamm,Reformer,7,6,1,14.3,False
+2026-12-10 10:15:33,137681346,Sculpt 🤎 Reformer,2027-01-08 16:00:00,Vendredi,16:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137681453,Dynamic Fit 🤎 Reformer,2027-01-08 17:00:00,Vendredi,17:00,Nathalie Hamm,Reformer,7,6,1,14.3,False
+2026-12-10 10:15:33,137681512,Fondation 2 🤎 Reformer,2027-01-08 18:00:00,Vendredi,18:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137682652,Sculpt 🤎 Reformer,2027-01-09 09:00:00,Samedi,09:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137682689,Core & Tone 🤎 Reformer,2027-01-09 10:00:00,Samedi,10:00,Léa Aveline,Reformer,7,6,1,14.3,False
+2026-12-10 10:15:33,137682737,Dynamic Fit 🤎 Reformer,2027-01-09 11:00:00,Samedi,11:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137682799,Séance d’essai Sōma — Pilates Reformer ,2027-01-09 12:00:00,Samedi,12:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137682872,Fondation 1 🤎 Reformer,2027-01-10 09:00:00,Dimanche,09:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137683052,Sculpt 🤎 Reformer,2027-01-10 10:00:00,Dimanche,10:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137683071,Dynamic Fit 🤎 Reformer,2027-01-10 11:00:00,Dimanche,11:00,Léa Aveline,Reformer,7,6,1,14.3,False
+2026-12-10 10:15:33,137682991,Core & Tone 🤎 Reformer,2027-01-10 12:00:00,Dimanche,12:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137617892,Fondation 2 🤎 Reformer,2027-01-11 07:00:00,Lundi,07:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137618029,Sculpt 🤎 Reformer,2027-01-11 08:00:00,Lundi,08:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137618289,Dynamic Fit 🤎 Reformer,2027-01-11 09:00:00,Lundi,09:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137618355,Core & Tone 🤎 Reformer,2027-01-11 11:00:00,Lundi,11:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137618417,Fondation 2 🤎 Reformer,2027-01-11 12:15:00,Lundi,12:15,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620276,Dynamic Fit 🤎 Reformer,2027-01-11 13:15:00,Lundi,13:15,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137618729,Fondation 2 🤎 Reformer,2027-01-11 17:00:00,Lundi,17:00,Sabine  Forêt ,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137618825,Core & Tone 🤎 Reformer,2027-01-11 18:00:00,Lundi,18:00,Sabine  Forêt ,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137619325,Sculpt 🤎 Reformer,2027-01-11 19:00:00,Lundi,19:00,Sabine  Forêt ,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137619920,Fondation 2 🤎 Reformer,2027-01-12 07:00:00,Mardi,07:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137619981,Core & Tone 🤎 Reformer,2027-01-12 08:00:00,Mardi,08:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620120,Fondation 1 🤎 Reformer,2027-01-12 09:00:00,Mardi,09:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620039,Fondation 2 🤎 Reformer,2027-01-12 10:00:00,Mardi,10:00,Nathalie Hamm,Reformer,7,6,1,14.3,False
+2026-12-10 10:15:33,137620244,Sculpt 🤎 Reformer,2027-01-12 12:15:00,Mardi,12:15,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620397,Dynamic Fit 🤎 Reformer,2027-01-12 13:15:00,Mardi,13:15,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620328,Soft & Stretch 🤎 Reformer,2027-01-12 14:30:00,Mardi,14:30,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620450,Core & Tone 🤎 Reformer,2027-01-12 16:00:00,Mardi,16:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620512,Fondation 2 🤎 Reformer,2027-01-12 17:00:00,Mardi,17:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620545,Dynamic Fit 🤎 Reformer,2027-01-12 18:00:00,Mardi,18:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620598,Sculpt 🤎 Reformer,2027-01-12 19:00:00,Mardi,19:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137679300,Sculpt 🤎 Reformer,2027-01-13 07:00:00,Mercredi,07:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137679395,Core & Tone 🤎 Reformer,2027-01-13 08:00:00,Mercredi,08:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137679452,Fondation 2 🤎 Reformer,2027-01-13 09:00:00,Mercredi,09:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137679528,Soft & Stretch 🤎 Reformer,2027-01-13 11:00:00,Mercredi,11:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137679583,Fondation 2 🤎 Reformer,2027-01-13 12:15:00,Mercredi,12:15,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137679732,Flow Trio 🤎 Reformer,2027-01-13 13:15:00,Mercredi,13:15,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,147427186,Dynamic Fit 🤎 Reformer,2027-01-13 14:30:00,Mercredi,14:30,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137680376,Fondation 1 🤎 Reformer,2027-01-13 17:00:00,Mercredi,17:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137680414,Fondation 2 🤎 Reformer,2027-01-13 18:00:00,Mercredi,18:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137680482,Core & Tone 🤎 Reformer,2027-01-13 19:00:00,Mercredi,19:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137680534,Sculpt 🤎 Reformer,2027-01-13 20:00:00,Mercredi,20:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137680579,Dynamic Fit 🤎 Reformer,2027-01-14 09:30:00,Jeudi,09:30,Andréa Brimboeuf,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137680764,Core & Tone 🤎 Reformer,2027-01-14 10:25:00,Jeudi,10:25,Andréa Brimboeuf,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137680702,Fondation 2 🤎 Reformer,2027-01-14 11:15:00,Jeudi,11:15,Andréa Brimboeuf,Reformer,7,6,1,14.3,False
+2026-12-10 10:15:33,137680812,Sculpt 🤎 Reformer,2027-01-14 12:15:00,Jeudi,12:15,Andréa Brimboeuf,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137680877,Dynamic Fit 🤎 Reformer,2027-01-14 13:15:00,Jeudi,13:15,Andréa Brimboeuf,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137681621,Fondation 2 🤎 Reformer,2027-01-15 08:00:00,Vendredi,08:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137681655,Fondation 1 🤎 Reformer,2027-01-15 09:00:00,Vendredi,09:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137681717,Core & Tone 🤎 Reformer,2027-01-15 10:00:00,Vendredi,10:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137681769,Core & Tone 🤎 Reformer,2027-01-15 12:15:00,Vendredi,12:15,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137681836,Fondation 2 🤎 Reformer,2027-01-15 13:15:00,Vendredi,13:15,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137681287,Fondation 1 🤎 Reformer,2027-01-15 15:00:00,Vendredi,15:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137681342,Sculpt 🤎 Reformer,2027-01-15 16:00:00,Vendredi,16:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137681466,Dynamic Fit 🤎 Reformer,2027-01-15 17:00:00,Vendredi,17:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137681527,Fondation 2 🤎 Reformer,2027-01-15 18:00:00,Vendredi,18:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137682649,Sculpt 🤎 Reformer,2027-01-16 09:00:00,Samedi,09:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137682687,Core & Tone 🤎 Reformer,2027-01-16 10:00:00,Samedi,10:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137682757,Dynamic Fit 🤎 Reformer,2027-01-16 11:00:00,Samedi,11:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137682806,Séance d’essai Sōma — Pilates Reformer ,2027-01-16 12:00:00,Samedi,12:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137682861,Fondation 1 🤎 Reformer,2027-01-17 09:00:00,Dimanche,09:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137683031,Sculpt 🤎 Reformer,2027-01-17 10:00:00,Dimanche,10:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137683090,Dynamic Fit 🤎 Reformer,2027-01-17 11:00:00,Dimanche,11:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137682980,Core & Tone 🤎 Reformer,2027-01-17 12:00:00,Dimanche,12:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137617896,Fondation 2 🤎 Reformer,2027-01-18 07:00:00,Lundi,07:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137618024,Sculpt 🤎 Reformer,2027-01-18 08:00:00,Lundi,08:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137618283,Dynamic Fit 🤎 Reformer,2027-01-18 09:00:00,Lundi,09:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137618364,Core & Tone 🤎 Reformer,2027-01-18 11:00:00,Lundi,11:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137618400,Fondation 2 🤎 Reformer,2027-01-18 12:15:00,Lundi,12:15,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620274,Dynamic Fit 🤎 Reformer,2027-01-18 13:15:00,Lundi,13:15,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137618738,Fondation 2 🤎 Reformer,2027-01-18 17:00:00,Lundi,17:00,Andréa Brimboeuf,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137618837,Core & Tone 🤎 Reformer,2027-01-18 18:00:00,Lundi,18:00,Andréa Brimboeuf,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137619223,Sculpt 🤎 Reformer,2027-01-18 19:00:00,Lundi,19:00,Andréa Brimboeuf,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137619917,Fondation 2 🤎 Reformer,2027-01-19 07:00:00,Mardi,07:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137619989,Core & Tone 🤎 Reformer,2027-01-19 08:00:00,Mardi,08:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620094,Fondation 1 🤎 Reformer,2027-01-19 09:00:00,Mardi,09:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620062,Fondation 2 🤎 Reformer,2027-01-19 10:00:00,Mardi,10:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620246,Sculpt 🤎 Reformer,2027-01-19 12:15:00,Mardi,12:15,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620383,Dynamic Fit 🤎 Reformer,2027-01-19 13:15:00,Mardi,13:15,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620330,Soft & Stretch 🤎 Reformer,2027-01-19 14:30:00,Mardi,14:30,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620441,Core & Tone 🤎 Reformer,2027-01-19 16:00:00,Mardi,16:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620497,Fondation 2 🤎 Reformer,2027-01-19 17:00:00,Mardi,17:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620555,Dynamic Fit 🤎 Reformer,2027-01-19 18:00:00,Mardi,18:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620597,Sculpt 🤎 Reformer,2027-01-19 19:00:00,Mardi,19:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137679335,Sculpt 🤎 Reformer,2027-01-20 07:00:00,Mercredi,07:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137679384,Core & Tone 🤎 Reformer,2027-01-20 08:00:00,Mercredi,08:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137679455,Fondation 2 🤎 Reformer,2027-01-20 09:00:00,Mercredi,09:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137679549,Soft & Stretch 🤎 Reformer,2027-01-20 11:00:00,Mercredi,11:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137679594,Fondation 2 🤎 Reformer,2027-01-20 12:15:00,Mercredi,12:15,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137679740,Flow Trio 🤎 Reformer,2027-01-20 13:15:00,Mercredi,13:15,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,147788704,Dynamic Fit 🤎 Reformer,2027-01-20 14:30:00,Mercredi,14:30,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137680374,Fondation 1 🤎 Reformer,2027-01-20 17:00:00,Mercredi,17:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137680437,Fondation 2 🤎 Reformer,2027-01-20 18:00:00,Mercredi,18:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137680475,Core & Tone 🤎 Reformer,2027-01-20 19:00:00,Mercredi,19:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137680523,Sculpt 🤎 Reformer,2027-01-20 20:00:00,Mercredi,20:00,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137680591,Dynamic Fit 🤎 Reformer,2027-01-21 09:15:00,Jeudi,09:15,Andréa Brimboeuf,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137680765,Core & Tone 🤎 Reformer,2027-01-21 10:25:00,Jeudi,10:25,Andréa Brimboeuf,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137681593,Fondation 2 🤎 Reformer,2027-01-22 08:00:00,Vendredi,08:00,Andréa Brimboeuf,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137681667,Fondation 1 🤎 Reformer,2027-01-22 09:00:00,Vendredi,09:00,Andréa Brimboeuf,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137681703,Core & Tone 🤎 Reformer,2027-01-22 10:00:00,Vendredi,10:00,Andréa Brimboeuf,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137681767,Core & Tone 🤎 Reformer,2027-01-22 12:15:00,Vendredi,12:15,Léa Aveline,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137681823,Fondation 2 🤎 Reformer,2027-01-22 13:15:00,Vendredi,13:15,Dani Johnson,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137681313,Fondation 1 🤎 Reformer,2027-01-22 15:00:00,Vendredi,15:00,Dani Johnson,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137681349,Sculpt 🤎 Reformer,2027-01-22 16:00:00,Vendredi,16:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137681468,Dynamic Fit 🤎 Reformer,2027-01-22 17:00:00,Vendredi,17:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137681510,Fondation 2 🤎 Reformer,2027-01-22 18:00:00,Vendredi,18:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137618422,Fondation 2 🤎 Reformer,2027-01-25 12:15:00,Lundi,12:15,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137620297,Dynamic Fit 🤎 Reformer,2027-01-25 13:15:00,Lundi,13:15,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137681594,Fondation 2 🤎 Reformer,2027-01-29 08:00:00,Vendredi,08:00,Andréa Brimboeuf,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137681643,Fondation 1 🤎 Reformer,2027-01-29 09:00:00,Vendredi,09:00,Andréa Brimboeuf,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137681707,Core & Tone 🤎 Reformer,2027-01-29 10:00:00,Vendredi,10:00,Andréa Brimboeuf,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137681771,Core & Tone 🤎 Reformer,2027-01-29 12:15:00,Vendredi,12:15,Dani Johnson,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137681831,Fondation 2 🤎 Reformer,2027-01-29 13:15:00,Vendredi,13:15,Dani Johnson,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137681310,Fondation 1 🤎 Reformer,2027-01-29 15:00:00,Vendredi,15:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137681344,Sculpt 🤎 Reformer,2027-01-29 16:00:00,Vendredi,16:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137681459,Dynamic Fit 🤎 Reformer,2027-01-29 17:00:00,Vendredi,17:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
+2026-12-10 10:15:33,137681534,Fondation 2 🤎 Reformer,2027-01-29 18:00:00,Vendredi,18:00,Nathalie Hamm,Reformer,7,7,0,0.0,False
