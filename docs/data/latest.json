@@ -1,5 +1,5 @@
 {
-  "snapshot_time": "2026-12-18 01:18:23",
+  "snapshot_time": "2026-12-19 01:06:32",
   "sessions": [
     {
       "horodatage": "2026-07-23 08:15:23",
@@ -24542,7 +24542,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137682637,
       "nom_session": "Sculpt 🤎 Reformer",
       "date_session": "2026-12-19 09:00:00",
@@ -24551,13 +24551,13 @@
       "coach": "Léa Aveline",
       "lieu": "Reformer",
       "capacite": 7,
-      "places_restantes": 6,
-      "places_reservees": 1,
-      "taux_remplissage_pct": 14.3,
+      "places_restantes": 3,
+      "places_reservees": 4,
+      "taux_remplissage_pct": 57.1,
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137682684,
       "nom_session": "Core & Tone 🤎 Reformer",
       "date_session": "2026-12-19 10:00:00",
@@ -24566,13 +24566,13 @@
       "coach": "Léa Aveline",
       "lieu": "Reformer",
       "capacite": 7,
-      "places_restantes": 2,
-      "places_reservees": 5,
-      "taux_remplissage_pct": 71.4,
+      "places_restantes": 1,
+      "places_reservees": 6,
+      "taux_remplissage_pct": 85.7,
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137682735,
       "nom_session": "Dynamic Fit 🤎 Reformer",
       "date_session": "2026-12-19 11:00:00",
@@ -24587,7 +24587,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137682814,
       "nom_session": "Fondation 2 🤎 Reformer",
       "date_session": "2026-12-19 12:00:00",
@@ -24596,13 +24596,13 @@
       "coach": "Léa Aveline",
       "lieu": "Reformer",
       "capacite": 7,
-      "places_restantes": 5,
-      "places_reservees": 2,
-      "taux_remplissage_pct": 28.6,
+      "places_restantes": 6,
+      "places_reservees": 1,
+      "taux_remplissage_pct": 14.3,
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137682854,
       "nom_session": "Fondation 1 🤎 Reformer",
       "date_session": "2026-12-20 09:00:00",
@@ -24617,7 +24617,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137683020,
       "nom_session": "Sculpt 🤎 Reformer",
       "date_session": "2026-12-20 10:00:00",
@@ -24632,7 +24632,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137683073,
       "nom_session": "Dynamic Fit 🤎 Reformer",
       "date_session": "2026-12-20 11:00:00",
@@ -24647,7 +24647,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137682962,
       "nom_session": "Core & Tone 🤎 Reformer",
       "date_session": "2026-12-20 12:00:00",
@@ -24677,7 +24677,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137618030,
       "nom_session": "Sculpt 🤎 Reformer",
       "date_session": "2026-12-21 08:00:00",
@@ -24686,13 +24686,13 @@
       "coach": "Nathalie Hamm",
       "lieu": "Reformer",
       "capacite": 7,
-      "places_restantes": 5,
-      "places_reservees": 2,
-      "taux_remplissage_pct": 28.6,
+      "places_restantes": 6,
+      "places_reservees": 1,
+      "taux_remplissage_pct": 14.3,
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137618287,
       "nom_session": "Dynamic Fit 🤎 Reformer",
       "date_session": "2026-12-21 09:00:00",
@@ -24701,9 +24701,9 @@
       "coach": "Nathalie Hamm",
       "lieu": "Reformer",
       "capacite": 7,
-      "places_restantes": 4,
-      "places_reservees": 3,
-      "taux_remplissage_pct": 42.9,
+      "places_restantes": 3,
+      "places_reservees": 4,
+      "taux_remplissage_pct": 57.1,
       "liste_attente_pleine": false
     },
     {
@@ -24722,7 +24722,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137618345,
       "nom_session": "Core & Tone 🤎 Reformer",
       "date_session": "2026-12-21 11:00:00",
@@ -24737,7 +24737,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137618397,
       "nom_session": "Fondation 2 🤎 Reformer",
       "date_session": "2026-12-21 12:15:00",
@@ -24746,9 +24746,9 @@
       "coach": "Nathalie Hamm",
       "lieu": "Reformer",
       "capacite": 7,
-      "places_restantes": 7,
-      "places_reservees": 0,
-      "taux_remplissage_pct": 0.0,
+      "places_restantes": 5,
+      "places_reservees": 2,
+      "taux_remplissage_pct": 28.6,
       "liste_attente_pleine": false
     },
     {
@@ -24782,7 +24782,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137618740,
       "nom_session": "Fondation 2 🤎 Reformer",
       "date_session": "2026-12-21 17:00:00",
@@ -24797,7 +24797,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137618830,
       "nom_session": "Core & Tone 🤎 Reformer",
       "date_session": "2026-12-21 18:00:00",
@@ -24812,7 +24812,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137619280,
       "nom_session": "Sculpt 🤎 Reformer",
       "date_session": "2026-12-21 19:00:00",
@@ -24842,7 +24842,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137619918,
       "nom_session": "Fondation 2 🤎 Reformer",
       "date_session": "2026-12-22 07:00:00",
@@ -24872,7 +24872,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137620085,
       "nom_session": "Core & Tone 🤎 Reformer",
       "date_session": "2026-12-22 09:00:00",
@@ -24887,7 +24887,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137620048,
       "nom_session": "Fondation 2 🤎 Reformer",
       "date_session": "2026-12-22 10:00:00",
@@ -24917,7 +24917,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 138840111,
       "nom_session": "Dynamic Fit ⭐️ Pilates Mat",
       "date_session": "2026-12-22 12:15:00",
@@ -24947,7 +24947,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 138840189,
       "nom_session": "Fondation 2 ⭐️ Pilates Mat ",
       "date_session": "2026-12-22 13:15:00",
@@ -24992,7 +24992,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137620486,
       "nom_session": "Fondation 2 🤎 Reformer",
       "date_session": "2026-12-22 17:00:00",
@@ -25007,7 +25007,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137620571,
       "nom_session": "Dynamic Fit 🤎 Reformer",
       "date_session": "2026-12-22 18:00:00",
@@ -25022,7 +25022,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137620599,
       "nom_session": "Sculpt 🤎 Reformer",
       "date_session": "2026-12-22 19:00:00",
@@ -25037,7 +25037,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137679306,
       "nom_session": "Sculpt 🤎 Reformer",
       "date_session": "2026-12-23 07:00:00",
@@ -25052,7 +25052,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137679378,
       "nom_session": "Core & Tone 🤎 Reformer",
       "date_session": "2026-12-23 08:00:00",
@@ -25067,7 +25067,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137679458,
       "nom_session": "Fondation 2 🤎 Reformer",
       "date_session": "2026-12-23 09:00:00",
@@ -25082,7 +25082,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137679526,
       "nom_session": "Soft & Stretch 🤎 Reformer",
       "date_session": "2026-12-23 11:00:00",
@@ -25091,13 +25091,13 @@
       "coach": "Nathalie Hamm",
       "lieu": "Reformer",
       "capacite": 7,
-      "places_restantes": 6,
-      "places_reservees": 1,
-      "taux_remplissage_pct": 14.3,
+      "places_restantes": 5,
+      "places_reservees": 2,
+      "taux_remplissage_pct": 28.6,
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137679601,
       "nom_session": "Fondation 2 🤎 Reformer",
       "date_session": "2026-12-23 12:15:00",
@@ -25106,9 +25106,9 @@
       "coach": "Nathalie Hamm",
       "lieu": "Reformer",
       "capacite": 7,
-      "places_restantes": 5,
-      "places_reservees": 2,
-      "taux_remplissage_pct": 28.6,
+      "places_restantes": 4,
+      "places_reservees": 3,
+      "taux_remplissage_pct": 42.9,
       "liste_attente_pleine": false
     },
     {
@@ -25157,7 +25157,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137680412,
       "nom_session": "Fondation 2 🤎 Reformer",
       "date_session": "2026-12-23 18:00:00",
@@ -25172,7 +25172,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137680474,
       "nom_session": "Core & Tone 🤎 Reformer",
       "date_session": "2026-12-23 19:00:00",
@@ -25187,7 +25187,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137680514,
       "nom_session": "Sculpt 🤎 Reformer",
       "date_session": "2026-12-23 20:00:00",
@@ -25202,7 +25202,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137680577,
       "nom_session": "Dynamic Fit 🤎 Reformer",
       "date_session": "2026-12-24 09:30:00",
@@ -25211,13 +25211,13 @@
       "coach": "Eva Bernard",
       "lieu": "Reformer",
       "capacite": 7,
-      "places_restantes": 6,
-      "places_reservees": 1,
-      "taux_remplissage_pct": 14.3,
+      "places_restantes": 5,
+      "places_reservees": 2,
+      "taux_remplissage_pct": 28.6,
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137680745,
       "nom_session": "Core & Tone 🤎 Reformer",
       "date_session": "2026-12-24 10:25:00",
@@ -25232,7 +25232,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137680712,
       "nom_session": "Fondation 2 🤎 Reformer",
       "date_session": "2026-12-24 11:15:00",
@@ -25247,7 +25247,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137680824,
       "nom_session": "Sculpt 🤎 Reformer",
       "date_session": "2026-12-24 12:15:00",
@@ -25262,7 +25262,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137680865,
       "nom_session": "Dynamic Fit 🤎 Reformer",
       "date_session": "2026-12-24 13:15:00",
@@ -25277,7 +25277,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137682636,
       "nom_session": "Sculpt 🤎 Reformer",
       "date_session": "2026-12-26 09:00:00",
@@ -25292,7 +25292,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137682681,
       "nom_session": "Core & Tone 🤎 Reformer",
       "date_session": "2026-12-26 10:00:00",
@@ -25301,13 +25301,13 @@
       "coach": "Léa Aveline",
       "lieu": "Reformer",
       "capacite": 7,
-      "places_restantes": 6,
-      "places_reservees": 1,
-      "taux_remplissage_pct": 14.3,
+      "places_restantes": 5,
+      "places_reservees": 2,
+      "taux_remplissage_pct": 28.6,
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137682739,
       "nom_session": "Dynamic Fit 🤎 Reformer",
       "date_session": "2026-12-26 11:00:00",
@@ -25322,7 +25322,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137682800,
       "nom_session": "Fondation 2 🤎 Reformer",
       "date_session": "2026-12-26 12:00:00",
@@ -25337,7 +25337,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137682870,
       "nom_session": "Fondation 1 🤎 Reformer",
       "date_session": "2026-12-27 09:00:00",
@@ -25352,7 +25352,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137683024,
       "nom_session": "Sculpt 🤎 Reformer",
       "date_session": "2026-12-27 10:00:00",
@@ -25367,7 +25367,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137683078,
       "nom_session": "Dynamic Fit 🤎 Reformer",
       "date_session": "2026-12-27 11:00:00",
@@ -25382,7 +25382,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137682981,
       "nom_session": "Core & Tone 🤎 Reformer",
       "date_session": "2026-12-27 12:00:00",
@@ -25412,7 +25412,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137618020,
       "nom_session": "Sculpt 🤎 Reformer",
       "date_session": "2026-12-28 08:00:00",
@@ -25427,7 +25427,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137618286,
       "nom_session": "Dynamic Fit 🤎 Reformer",
       "date_session": "2026-12-28 09:00:00",
@@ -25442,7 +25442,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137618351,
       "nom_session": "Core & Tone 🤎 Reformer",
       "date_session": "2026-12-28 11:00:00",
@@ -25457,7 +25457,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137618405,
       "nom_session": "Fondation 2 🤎 Reformer",
       "date_session": "2026-12-28 12:15:00",
@@ -25502,7 +25502,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137618734,
       "nom_session": "Fondation 2 🤎 Reformer",
       "date_session": "2026-12-28 17:00:00",
@@ -25517,7 +25517,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137618824,
       "nom_session": "Core & Tone 🤎 Reformer",
       "date_session": "2026-12-28 18:00:00",
@@ -25532,7 +25532,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137619323,
       "nom_session": "Sculpt 🤎 Reformer",
       "date_session": "2026-12-28 19:00:00",
@@ -25562,7 +25562,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137619913,
       "nom_session": "Fondation 2 🤎 Reformer",
       "date_session": "2026-12-29 07:00:00",
@@ -25637,7 +25637,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 138840112,
       "nom_session": "Dynamic Fit ⭐️ Pilates Mat",
       "date_session": "2026-12-29 12:15:00",
@@ -25667,7 +25667,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 138840188,
       "nom_session": "Fondation 2 ⭐️ Pilates Mat ",
       "date_session": "2026-12-29 13:15:00",
@@ -25712,7 +25712,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137620489,
       "nom_session": "Fondation 2 🤎 Reformer",
       "date_session": "2026-12-29 17:00:00",
@@ -25727,7 +25727,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137620564,
       "nom_session": "Dynamic Fit 🤎 Reformer",
       "date_session": "2026-12-29 18:00:00",
@@ -25742,7 +25742,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137620615,
       "nom_session": "Sculpt 🤎 Reformer",
       "date_session": "2026-12-29 19:00:00",
@@ -25877,7 +25877,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137680411,
       "nom_session": "Fondation 2 🤎 Reformer",
       "date_session": "2026-12-30 18:00:00",
@@ -25892,7 +25892,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137680487,
       "nom_session": "Core & Tone 🤎 Reformer",
       "date_session": "2026-12-30 19:00:00",
@@ -25907,7 +25907,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137680537,
       "nom_session": "Sculpt 🤎 Reformer",
       "date_session": "2026-12-30 20:00:00",
@@ -25922,7 +25922,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137680584,
       "nom_session": "Dynamic Fit 🤎 Reformer",
       "date_session": "2026-12-31 09:30:00",
@@ -25952,7 +25952,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137680699,
       "nom_session": "Fondation 2 🤎 Reformer",
       "date_session": "2026-12-31 11:15:00",
@@ -25967,7 +25967,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137680813,
       "nom_session": "Sculpt 🤎 Reformer",
       "date_session": "2026-12-31 12:15:00",
@@ -25982,7 +25982,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137680851,
       "nom_session": "Dynamic Fit 🤎 Reformer",
       "date_session": "2026-12-31 13:15:00",
@@ -25997,7 +25997,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137682620,
       "nom_session": "Sculpt 🤎 Reformer",
       "date_session": "2027-01-02 09:00:00",
@@ -26012,7 +26012,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137682683,
       "nom_session": "Core & Tone 🤎 Reformer",
       "date_session": "2027-01-02 10:00:00",
@@ -26027,7 +26027,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137682742,
       "nom_session": "Dynamic Fit 🤎 Reformer",
       "date_session": "2027-01-02 11:00:00",
@@ -26042,7 +26042,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137682812,
       "nom_session": "Fondation 2 🤎 Reformer",
       "date_session": "2027-01-02 12:00:00",
@@ -26057,7 +26057,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137682860,
       "nom_session": "Fondation 1 🤎 Reformer",
       "date_session": "2027-01-03 09:00:00",
@@ -26072,7 +26072,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137683032,
       "nom_session": "Sculpt 🤎 Reformer",
       "date_session": "2027-01-03 10:00:00",
@@ -26087,7 +26087,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137683099,
       "nom_session": "Dynamic Fit 🤎 Reformer",
       "date_session": "2027-01-03 11:00:00",
@@ -26102,7 +26102,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137682965,
       "nom_session": "Core & Tone 🤎 Reformer",
       "date_session": "2027-01-03 12:00:00",
@@ -26132,7 +26132,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137618021,
       "nom_session": "Sculpt 🤎 Reformer",
       "date_session": "2027-01-04 08:00:00",
@@ -26147,7 +26147,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137618282,
       "nom_session": "Dynamic Fit 🤎 Reformer",
       "date_session": "2027-01-04 09:00:00",
@@ -26162,7 +26162,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137618343,
       "nom_session": "Core & Tone 🤎 Reformer",
       "date_session": "2027-01-04 11:00:00",
@@ -26177,7 +26177,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137618401,
       "nom_session": "Fondation 2 🤎 Reformer",
       "date_session": "2027-01-04 12:15:00",
@@ -26222,7 +26222,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137618723,
       "nom_session": "Fondation 2 🤎 Reformer",
       "date_session": "2027-01-04 17:00:00",
@@ -26237,7 +26237,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137618823,
       "nom_session": "Core & Tone 🤎 Reformer",
       "date_session": "2027-01-04 18:00:00",
@@ -26252,7 +26252,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137619255,
       "nom_session": "Sculpt 🤎 Reformer",
       "date_session": "2027-01-04 19:00:00",
@@ -26282,7 +26282,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137619939,
       "nom_session": "Fondation 2 🤎 Reformer",
       "date_session": "2027-01-05 07:00:00",
@@ -26357,7 +26357,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 138840121,
       "nom_session": "Dynamic Fit ⭐️ Pilates Mat",
       "date_session": "2027-01-05 12:15:00",
@@ -26387,7 +26387,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 138840182,
       "nom_session": "Fondation 2 ⭐️ Pilates Mat ",
       "date_session": "2027-01-05 13:15:00",
@@ -26432,7 +26432,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137620504,
       "nom_session": "Fondation 2 🤎 Reformer",
       "date_session": "2027-01-05 17:00:00",
@@ -26447,7 +26447,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137620554,
       "nom_session": "Dynamic Fit 🤎 Reformer",
       "date_session": "2027-01-05 18:00:00",
@@ -26462,7 +26462,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137620605,
       "nom_session": "Sculpt 🤎 Reformer",
       "date_session": "2027-01-05 19:00:00",
@@ -26582,7 +26582,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137680364,
       "nom_session": "Fondation 1 🤎 Reformer",
       "date_session": "2027-01-06 17:00:00",
@@ -26597,7 +26597,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137680422,
       "nom_session": "Fondation 2 🤎 Reformer",
       "date_session": "2027-01-06 18:00:00",
@@ -26612,7 +26612,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137680486,
       "nom_session": "Core & Tone 🤎 Reformer",
       "date_session": "2027-01-06 19:00:00",
@@ -26627,7 +26627,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137680532,
       "nom_session": "Sculpt 🤎 Reformer",
       "date_session": "2027-01-06 20:00:00",
@@ -26642,7 +26642,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137680576,
       "nom_session": "Dynamic Fit 🤎 Reformer",
       "date_session": "2027-01-07 09:30:00",
@@ -26672,7 +26672,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137680688,
       "nom_session": "Fondation 2 🤎 Reformer",
       "date_session": "2027-01-07 11:15:00",
@@ -26687,7 +26687,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137680804,
       "nom_session": "Sculpt 🤎 Reformer",
       "date_session": "2027-01-07 12:15:00",
@@ -26702,7 +26702,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137680862,
       "nom_session": "Dynamic Fit 🤎 Reformer",
       "date_session": "2027-01-07 13:15:00",
@@ -26732,7 +26732,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137681649,
       "nom_session": "Fondation 1 🤎 Reformer",
       "date_session": "2027-01-08 09:00:00",
@@ -26747,7 +26747,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137681726,
       "nom_session": "Core & Tone 🤎 Reformer",
       "date_session": "2027-01-08 10:00:00",
@@ -26762,7 +26762,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137681766,
       "nom_session": "Core & Tone 🤎 Reformer",
       "date_session": "2027-01-08 12:15:00",
@@ -26792,7 +26792,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137681298,
       "nom_session": "Fondation 1 🤎 Reformer",
       "date_session": "2027-01-08 15:00:00",
@@ -26807,7 +26807,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137681346,
       "nom_session": "Sculpt 🤎 Reformer",
       "date_session": "2027-01-08 16:00:00",
@@ -26822,7 +26822,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137681453,
       "nom_session": "Dynamic Fit 🤎 Reformer",
       "date_session": "2027-01-08 17:00:00",
@@ -26837,7 +26837,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137681512,
       "nom_session": "Fondation 2 🤎 Reformer",
       "date_session": "2027-01-08 18:00:00",
@@ -26852,7 +26852,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137682652,
       "nom_session": "Sculpt 🤎 Reformer",
       "date_session": "2027-01-09 09:00:00",
@@ -26867,7 +26867,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137682689,
       "nom_session": "Core & Tone 🤎 Reformer",
       "date_session": "2027-01-09 10:00:00",
@@ -26882,7 +26882,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137682737,
       "nom_session": "Dynamic Fit 🤎 Reformer",
       "date_session": "2027-01-09 11:00:00",
@@ -26897,7 +26897,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137682799,
       "nom_session": "Séance d’essai Sōma — Pilates Reformer ",
       "date_session": "2027-01-09 12:00:00",
@@ -26912,7 +26912,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137682872,
       "nom_session": "Fondation 1 🤎 Reformer",
       "date_session": "2027-01-10 09:00:00",
@@ -26927,7 +26927,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137683052,
       "nom_session": "Sculpt 🤎 Reformer",
       "date_session": "2027-01-10 10:00:00",
@@ -26942,7 +26942,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137683071,
       "nom_session": "Dynamic Fit 🤎 Reformer",
       "date_session": "2027-01-10 11:00:00",
@@ -26957,7 +26957,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137682991,
       "nom_session": "Core & Tone 🤎 Reformer",
       "date_session": "2027-01-10 12:00:00",
@@ -26987,7 +26987,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137618029,
       "nom_session": "Sculpt 🤎 Reformer",
       "date_session": "2027-01-11 08:00:00",
@@ -27002,7 +27002,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137618289,
       "nom_session": "Dynamic Fit 🤎 Reformer",
       "date_session": "2027-01-11 09:00:00",
@@ -27017,7 +27017,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137618355,
       "nom_session": "Core & Tone 🤎 Reformer",
       "date_session": "2027-01-11 11:00:00",
@@ -27032,7 +27032,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137618417,
       "nom_session": "Fondation 2 🤎 Reformer",
       "date_session": "2027-01-11 12:15:00",
@@ -27077,7 +27077,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137618729,
       "nom_session": "Fondation 2 🤎 Reformer",
       "date_session": "2027-01-11 17:00:00",
@@ -27092,7 +27092,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137618825,
       "nom_session": "Core & Tone 🤎 Reformer",
       "date_session": "2027-01-11 18:00:00",
@@ -27107,7 +27107,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137619325,
       "nom_session": "Sculpt 🤎 Reformer",
       "date_session": "2027-01-11 19:00:00",
@@ -27122,7 +27122,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137619920,
       "nom_session": "Fondation 2 🤎 Reformer",
       "date_session": "2027-01-12 07:00:00",
@@ -27242,7 +27242,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137620512,
       "nom_session": "Fondation 2 🤎 Reformer",
       "date_session": "2027-01-12 17:00:00",
@@ -27257,7 +27257,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137620545,
       "nom_session": "Dynamic Fit 🤎 Reformer",
       "date_session": "2027-01-12 18:00:00",
@@ -27272,7 +27272,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137620598,
       "nom_session": "Sculpt 🤎 Reformer",
       "date_session": "2027-01-12 19:00:00",
@@ -27407,7 +27407,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137680414,
       "nom_session": "Fondation 2 🤎 Reformer",
       "date_session": "2027-01-13 18:00:00",
@@ -27422,7 +27422,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137680482,
       "nom_session": "Core & Tone 🤎 Reformer",
       "date_session": "2027-01-13 19:00:00",
@@ -27437,7 +27437,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137680534,
       "nom_session": "Sculpt 🤎 Reformer",
       "date_session": "2027-01-13 20:00:00",
@@ -27452,7 +27452,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137680579,
       "nom_session": "Dynamic Fit 🤎 Reformer",
       "date_session": "2027-01-14 09:30:00",
@@ -27482,7 +27482,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137680702,
       "nom_session": "Fondation 2 🤎 Reformer",
       "date_session": "2027-01-14 11:15:00",
@@ -27497,7 +27497,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137680812,
       "nom_session": "Sculpt 🤎 Reformer",
       "date_session": "2027-01-14 12:15:00",
@@ -27512,7 +27512,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137680877,
       "nom_session": "Dynamic Fit 🤎 Reformer",
       "date_session": "2027-01-14 13:15:00",
@@ -27542,7 +27542,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137681655,
       "nom_session": "Fondation 1 🤎 Reformer",
       "date_session": "2027-01-15 09:00:00",
@@ -27557,7 +27557,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137681717,
       "nom_session": "Core & Tone 🤎 Reformer",
       "date_session": "2027-01-15 10:00:00",
@@ -27572,7 +27572,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137681769,
       "nom_session": "Core & Tone 🤎 Reformer",
       "date_session": "2027-01-15 12:15:00",
@@ -27602,7 +27602,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137681287,
       "nom_session": "Fondation 1 🤎 Reformer",
       "date_session": "2027-01-15 15:00:00",
@@ -27617,7 +27617,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137681342,
       "nom_session": "Sculpt 🤎 Reformer",
       "date_session": "2027-01-15 16:00:00",
@@ -27632,7 +27632,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137681466,
       "nom_session": "Dynamic Fit 🤎 Reformer",
       "date_session": "2027-01-15 17:00:00",
@@ -27647,7 +27647,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137681527,
       "nom_session": "Fondation 2 🤎 Reformer",
       "date_session": "2027-01-15 18:00:00",
@@ -27662,7 +27662,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137682649,
       "nom_session": "Sculpt 🤎 Reformer",
       "date_session": "2027-01-16 09:00:00",
@@ -27677,7 +27677,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137682687,
       "nom_session": "Core & Tone 🤎 Reformer",
       "date_session": "2027-01-16 10:00:00",
@@ -27692,7 +27692,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137682757,
       "nom_session": "Dynamic Fit 🤎 Reformer",
       "date_session": "2027-01-16 11:00:00",
@@ -27707,7 +27707,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137682806,
       "nom_session": "Séance d’essai Sōma — Pilates Reformer ",
       "date_session": "2027-01-16 12:00:00",
@@ -27722,7 +27722,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137682861,
       "nom_session": "Fondation 1 🤎 Reformer",
       "date_session": "2027-01-17 09:00:00",
@@ -27737,7 +27737,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137683031,
       "nom_session": "Sculpt 🤎 Reformer",
       "date_session": "2027-01-17 10:00:00",
@@ -27752,7 +27752,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137683090,
       "nom_session": "Dynamic Fit 🤎 Reformer",
       "date_session": "2027-01-17 11:00:00",
@@ -27767,7 +27767,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137682980,
       "nom_session": "Core & Tone 🤎 Reformer",
       "date_session": "2027-01-17 12:00:00",
@@ -27797,7 +27797,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137618024,
       "nom_session": "Sculpt 🤎 Reformer",
       "date_session": "2027-01-18 08:00:00",
@@ -27812,7 +27812,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137618283,
       "nom_session": "Dynamic Fit 🤎 Reformer",
       "date_session": "2027-01-18 09:00:00",
@@ -27827,7 +27827,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137618364,
       "nom_session": "Core & Tone 🤎 Reformer",
       "date_session": "2027-01-18 11:00:00",
@@ -27842,7 +27842,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137618400,
       "nom_session": "Fondation 2 🤎 Reformer",
       "date_session": "2027-01-18 12:15:00",
@@ -27872,7 +27872,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137618738,
       "nom_session": "Fondation 2 🤎 Reformer",
       "date_session": "2027-01-18 17:00:00",
@@ -27887,7 +27887,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137618837,
       "nom_session": "Core & Tone 🤎 Reformer",
       "date_session": "2027-01-18 18:00:00",
@@ -27902,7 +27902,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137619223,
       "nom_session": "Sculpt 🤎 Reformer",
       "date_session": "2027-01-18 19:00:00",
@@ -27917,7 +27917,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137619917,
       "nom_session": "Fondation 2 🤎 Reformer",
       "date_session": "2027-01-19 07:00:00",
@@ -28037,7 +28037,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137620497,
       "nom_session": "Fondation 2 🤎 Reformer",
       "date_session": "2027-01-19 17:00:00",
@@ -28052,7 +28052,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137620555,
       "nom_session": "Dynamic Fit 🤎 Reformer",
       "date_session": "2027-01-19 18:00:00",
@@ -28067,7 +28067,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137620597,
       "nom_session": "Sculpt 🤎 Reformer",
       "date_session": "2027-01-19 19:00:00",
@@ -28202,7 +28202,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137680437,
       "nom_session": "Fondation 2 🤎 Reformer",
       "date_session": "2027-01-20 18:00:00",
@@ -28217,7 +28217,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137680475,
       "nom_session": "Core & Tone 🤎 Reformer",
       "date_session": "2027-01-20 19:00:00",
@@ -28232,7 +28232,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137680523,
       "nom_session": "Sculpt 🤎 Reformer",
       "date_session": "2027-01-20 20:00:00",
@@ -28247,7 +28247,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137680591,
       "nom_session": "Dynamic Fit 🤎 Reformer",
       "date_session": "2027-01-21 09:15:00",
@@ -28277,7 +28277,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137680693,
       "nom_session": "Fondation 2 🤎 Reformer",
       "date_session": "2027-01-21 11:15:00",
@@ -28292,7 +28292,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137680800,
       "nom_session": "Sculpt 🤎 Reformer",
       "date_session": "2027-01-21 12:15:00",
@@ -28307,7 +28307,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137680870,
       "nom_session": "Dynamic Fit 🤎 Reformer",
       "date_session": "2027-01-21 13:15:00",
@@ -28337,7 +28337,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137681667,
       "nom_session": "Fondation 1 🤎 Reformer",
       "date_session": "2027-01-22 09:00:00",
@@ -28352,7 +28352,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137681703,
       "nom_session": "Core & Tone 🤎 Reformer",
       "date_session": "2027-01-22 10:00:00",
@@ -28367,7 +28367,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137681767,
       "nom_session": "Core & Tone 🤎 Reformer",
       "date_session": "2027-01-22 12:15:00",
@@ -28397,7 +28397,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137681313,
       "nom_session": "Fondation 1 🤎 Reformer",
       "date_session": "2027-01-22 15:00:00",
@@ -28412,7 +28412,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137681349,
       "nom_session": "Sculpt 🤎 Reformer",
       "date_session": "2027-01-22 16:00:00",
@@ -28427,7 +28427,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137681468,
       "nom_session": "Dynamic Fit 🤎 Reformer",
       "date_session": "2027-01-22 17:00:00",
@@ -28442,7 +28442,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137681510,
       "nom_session": "Fondation 2 🤎 Reformer",
       "date_session": "2027-01-22 18:00:00",
@@ -28457,7 +28457,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137682622,
       "nom_session": "Sculpt 🤎 Reformer",
       "date_session": "2027-01-23 09:00:00",
@@ -28472,7 +28472,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137682693,
       "nom_session": "Core & Tone 🤎 Reformer",
       "date_session": "2027-01-23 10:00:00",
@@ -28487,7 +28487,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137682752,
       "nom_session": "Dynamic Fit 🤎 Reformer",
       "date_session": "2027-01-23 11:00:00",
@@ -28502,7 +28502,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137682817,
       "nom_session": "Séance d’essai Sōma — Pilates Reformer ",
       "date_session": "2027-01-23 12:00:00",
@@ -28517,7 +28517,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137682856,
       "nom_session": "Fondation 1 🤎 Reformer",
       "date_session": "2027-01-24 09:00:00",
@@ -28532,7 +28532,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137683050,
       "nom_session": "Sculpt 🤎 Reformer",
       "date_session": "2027-01-24 10:00:00",
@@ -28547,7 +28547,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137683077,
       "nom_session": "Dynamic Fit 🤎 Reformer",
       "date_session": "2027-01-24 11:00:00",
@@ -28562,7 +28562,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137682984,
       "nom_session": "Core & Tone 🤎 Reformer",
       "date_session": "2027-01-24 12:00:00",
@@ -28592,7 +28592,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137618026,
       "nom_session": "Sculpt 🤎 Reformer",
       "date_session": "2027-01-25 08:00:00",
@@ -28607,7 +28607,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137618284,
       "nom_session": "Dynamic Fit 🤎 Reformer",
       "date_session": "2027-01-25 09:00:00",
@@ -28622,7 +28622,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137618366,
       "nom_session": "Core & Tone 🤎 Reformer",
       "date_session": "2027-01-25 11:00:00",
@@ -28637,7 +28637,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137618422,
       "nom_session": "Fondation 2 🤎 Reformer",
       "date_session": "2027-01-25 12:15:00",
@@ -28667,7 +28667,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137618733,
       "nom_session": "Fondation 2 🤎 Reformer",
       "date_session": "2027-01-25 17:00:00",
@@ -28682,7 +28682,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137618850,
       "nom_session": "Core & Tone 🤎 Reformer",
       "date_session": "2027-01-25 18:00:00",
@@ -28697,7 +28697,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137619281,
       "nom_session": "Sculpt 🤎 Reformer",
       "date_session": "2027-01-25 19:00:00",
@@ -28712,7 +28712,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137619925,
       "nom_session": "Fondation 2 🤎 Reformer",
       "date_session": "2027-01-26 07:00:00",
@@ -28832,7 +28832,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137620513,
       "nom_session": "Fondation 2 🤎 Reformer",
       "date_session": "2027-01-26 17:00:00",
@@ -28847,7 +28847,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137620551,
       "nom_session": "Dynamic Fit 🤎 Reformer",
       "date_session": "2027-01-26 18:00:00",
@@ -28862,7 +28862,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137620596,
       "nom_session": "Sculpt 🤎 Reformer",
       "date_session": "2027-01-26 19:00:00",
@@ -28922,7 +28922,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137680410,
       "nom_session": "Fondation 2 🤎 Reformer",
       "date_session": "2027-01-27 18:00:00",
@@ -28937,7 +28937,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137680488,
       "nom_session": "Core & Tone 🤎 Reformer",
       "date_session": "2027-01-27 19:00:00",
@@ -28952,7 +28952,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137680517,
       "nom_session": "Sculpt 🤎 Reformer",
       "date_session": "2027-01-27 20:00:00",
@@ -28967,7 +28967,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137680606,
       "nom_session": "Dynamic Fit 🤎 Reformer",
       "date_session": "2027-01-28 09:15:00",
@@ -28982,7 +28982,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137680685,
       "nom_session": "Fondation 2 🤎 Reformer",
       "date_session": "2027-01-28 11:15:00",
@@ -28997,7 +28997,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137680807,
       "nom_session": "Sculpt 🤎 Reformer",
       "date_session": "2027-01-28 12:15:00",
@@ -29012,7 +29012,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137680868,
       "nom_session": "Dynamic Fit 🤎 Reformer",
       "date_session": "2027-01-28 13:15:00",
@@ -29042,7 +29042,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137681643,
       "nom_session": "Fondation 1 🤎 Reformer",
       "date_session": "2027-01-29 09:00:00",
@@ -29057,7 +29057,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137681707,
       "nom_session": "Core & Tone 🤎 Reformer",
       "date_session": "2027-01-29 10:00:00",
@@ -29072,7 +29072,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137681771,
       "nom_session": "Core & Tone 🤎 Reformer",
       "date_session": "2027-01-29 12:15:00",
@@ -29102,7 +29102,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137681310,
       "nom_session": "Fondation 1 🤎 Reformer",
       "date_session": "2027-01-29 15:00:00",
@@ -29117,7 +29117,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137681344,
       "nom_session": "Sculpt 🤎 Reformer",
       "date_session": "2027-01-29 16:00:00",
@@ -29132,7 +29132,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137681459,
       "nom_session": "Dynamic Fit 🤎 Reformer",
       "date_session": "2027-01-29 17:00:00",
@@ -29147,7 +29147,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137681534,
       "nom_session": "Fondation 2 🤎 Reformer",
       "date_session": "2027-01-29 18:00:00",
@@ -29177,7 +29177,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137681654,
       "nom_session": "Fondation 1 🤎 Reformer",
       "date_session": "2027-02-05 09:00:00",
@@ -29192,7 +29192,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137681697,
       "nom_session": "Core & Tone 🤎 Reformer",
       "date_session": "2027-02-05 10:00:00",
@@ -29207,7 +29207,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137681770,
       "nom_session": "Core & Tone 🤎 Reformer",
       "date_session": "2027-02-05 12:15:00",
@@ -29237,7 +29237,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137681311,
       "nom_session": "Fondation 1 🤎 Reformer",
       "date_session": "2027-02-05 15:00:00",
@@ -29252,7 +29252,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137681341,
       "nom_session": "Sculpt 🤎 Reformer",
       "date_session": "2027-02-05 16:00:00",
@@ -29267,7 +29267,7 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137681447,
       "nom_session": "Dynamic Fit 🤎 Reformer",
       "date_session": "2027-02-05 17:00:00",
@@ -29282,10 +29282,115 @@
       "liste_attente_pleine": false
     },
     {
-      "horodatage": "2026-12-18 01:18:23",
+      "horodatage": "2026-12-19 01:06:32",
       "id_session": 137681500,
       "nom_session": "Fondation 2 🤎 Reformer",
       "date_session": "2027-02-05 18:00:00",
+      "jour_semaine": "Vendredi",
+      "heure": "18:00",
+      "coach": "Nathalie Hamm",
+      "lieu": "Reformer",
+      "capacite": 7,
+      "places_restantes": 7,
+      "places_reservees": 0,
+      "taux_remplissage_pct": 0.0,
+      "liste_attente_pleine": false
+    },
+    {
+      "horodatage": "2026-12-19 01:06:32",
+      "id_session": 137681665,
+      "nom_session": "Fondation 1 🤎 Reformer",
+      "date_session": "2027-02-12 09:00:00",
+      "jour_semaine": "Vendredi",
+      "heure": "09:00",
+      "coach": "Léa Aveline",
+      "lieu": "Reformer",
+      "capacite": 7,
+      "places_restantes": 7,
+      "places_reservees": 0,
+      "taux_remplissage_pct": 0.0,
+      "liste_attente_pleine": false
+    },
+    {
+      "horodatage": "2026-12-19 01:06:32",
+      "id_session": 137681702,
+      "nom_session": "Core & Tone 🤎 Reformer",
+      "date_session": "2027-02-12 10:00:00",
+      "jour_semaine": "Vendredi",
+      "heure": "10:00",
+      "coach": "Léa Aveline",
+      "lieu": "Reformer",
+      "capacite": 7,
+      "places_restantes": 7,
+      "places_reservees": 0,
+      "taux_remplissage_pct": 0.0,
+      "liste_attente_pleine": false
+    },
+    {
+      "horodatage": "2026-12-19 01:06:32",
+      "id_session": 137681768,
+      "nom_session": "Core & Tone 🤎 Reformer",
+      "date_session": "2027-02-12 12:15:00",
+      "jour_semaine": "Vendredi",
+      "heure": "12:15",
+      "coach": "Léa Aveline",
+      "lieu": "Reformer",
+      "capacite": 7,
+      "places_restantes": 7,
+      "places_reservees": 0,
+      "taux_remplissage_pct": 0.0,
+      "liste_attente_pleine": false
+    },
+    {
+      "horodatage": "2026-12-19 01:06:32",
+      "id_session": 137681288,
+      "nom_session": "Fondation 1 🤎 Reformer",
+      "date_session": "2027-02-12 15:00:00",
+      "jour_semaine": "Vendredi",
+      "heure": "15:00",
+      "coach": "Nathalie Hamm",
+      "lieu": "Reformer",
+      "capacite": 7,
+      "places_restantes": 7,
+      "places_reservees": 0,
+      "taux_remplissage_pct": 0.0,
+      "liste_attente_pleine": false
+    },
+    {
+      "horodatage": "2026-12-19 01:06:32",
+      "id_session": 137681340,
+      "nom_session": "Sculpt 🤎 Reformer",
+      "date_session": "2027-02-12 16:00:00",
+      "jour_semaine": "Vendredi",
+      "heure": "16:00",
+      "coach": "Nathalie Hamm",
+      "lieu": "Reformer",
+      "capacite": 7,
+      "places_restantes": 7,
+      "places_reservees": 0,
+      "taux_remplissage_pct": 0.0,
+      "liste_attente_pleine": false
+    },
+    {
+      "horodatage": "2026-12-19 01:06:32",
+      "id_session": 137681451,
+      "nom_session": "Dynamic Fit 🤎 Reformer",
+      "date_session": "2027-02-12 17:00:00",
+      "jour_semaine": "Vendredi",
+      "heure": "17:00",
+      "coach": "Nathalie Hamm",
+      "lieu": "Reformer",
+      "capacite": 7,
+      "places_restantes": 7,
+      "places_reservees": 0,
+      "taux_remplissage_pct": 0.0,
+      "liste_attente_pleine": false
+    },
+    {
+      "horodatage": "2026-12-19 01:06:32",
+      "id_session": 137681505,
+      "nom_session": "Fondation 2 🤎 Reformer",
+      "date_session": "2027-02-12 18:00:00",
       "jour_semaine": "Vendredi",
       "heure": "18:00",
       "coach": "Nathalie Hamm",
